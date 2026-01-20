@@ -2,9 +2,23 @@
 <html>
 <head>
 <meta charset="utf-8">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/gitalk@1/dist/gitalk.css">
+  <script src="https://cdn.jsdelivr.net/npm/gitalk@1/dist/gitalk.min.js"></script>
 <title>Paste</title>
 </head>
-<body>
+<body><div id="gitalk-container"></div>
+<script>
+var gitalk = new Gitalk({
+  clientID: 'Ov23liBxQX1OzOZaso5J',
+  clientSecret: '1fb5c016ab31d66f5c42e130544106ec325de055',
+  repo: 'gtalk1',
+  owner: 'kingsoft2021',
+  admin: ['kingsoft2021'],
+  id: location.pathname,      // Ensure uniqueness and length less than 50
+  distractionFreeMode: false  // Facebook-like distraction free mode
+})
+gitalk.render('gitalk-container')
+</script>
 
 </body>
 </html>
